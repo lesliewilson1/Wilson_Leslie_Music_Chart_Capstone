@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Zalando Sans", sans-serif;
+}
+
+body {
+  background-image: url("../public/Bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+a {
+  text-decoration: none;
+
+}
+ 
+.submitted-tracks button {
+    background: transparent;
+    border: 2px solid #007bff;
+    color: #007bff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.submitted-tracks button:hover {
+    background: #007bff;
+    color: white;
+}
+
+
+.submitted-tracks button:first-of-type {
+    border-color: #28a745;
+    color: #28a745;
+}
+
+.submitted-tracks button:first-of-type:hover {
+    background: #28a745;
+    color: white;
+}
+
+.submitted-tracks button:last-of-type {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.submitted-tracks button:last-of-type:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.contact button[type="submit"] {
+    margin-top: 20px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.contact button[type="submit"]:hover {
+    background: #007bff;
+    color: white;
+}
+
+.contact{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  min-height: 100vh;
+}
+
+.chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+form {
+  max-width: 600px;
+  width: 100%;
+  background: white;
+  padding: 25px 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, .1);
+  color:rgb(0, 0, 0);
+  margin: 25px;
+}
+
+form h2 {
+  font-size: 30px;
+  text-align: center;
+
+}
+
+form .input-box {
+  margin-top: 20px;
+}
+
+form .field {
+  width: 100%;
+  height: 50px;
+  background: transparent;
+  border: 2px solid #ddd;
+  outline: none;
+  border-radius: 6px;
+  padding:15px;
+  font-size: 16px;
+  color:rgb(0, 0, 0);
+  margin-top: 8px;
+}
+
+.tracks-list {
+  margin-top: 40px;
+}
+
+.submitted-tracks {
+  list-style-type: none;
+  margin-top: 30px;
+  text-align: center;
+  font-size: 20px;
+}
+
+ul li {
+  margin-bottom: 10px
+}
+
+.chart-header {
+  grid-column: 1 / -1;
+}
+
+.chart-header h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+  white-space: normal;
+  overflow: visible;
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+}
+
+.chart-row {
+  display: grid;
+  grid-template-columns: 40px 1fr 120px;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.chart-row img {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+  justify-self: end;
+ 
+}
+
+.number {
+    font-weight: bold;
+    color: #666;
+    font-size: 18px;
+    text-align: center;
+}
+
+.name {
+    font-weight: bold;
+    color: #000000;
+    font-size: 14;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+}
+.artist {
+    font-weight: bold;
+    color: #646464;
+    font-size: 14;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+}
+
